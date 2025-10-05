@@ -2323,7 +2323,7 @@ v23.BorderSizePixel = 0;
 v23.Position = UDim2.new(0.120833337 - 0.1, 0, 0.0952890813 + 0.01, 0);
 v23.Size = UDim2.new(0, 50, 0, 50);
 v23.Draggable = true;
-v23.Image = "http://www.roblox.com/asset/?id=119279132288005";
+v23.Image = "http://www.roblox.com/asset/?id=82556129888818";
 
 v24.Parent = v23;
 v24.CornerRadius = UDim.new(1, 0);
@@ -2414,7 +2414,7 @@ spawn(function()
         if _G.FastAttackStrix_Mode then
             pcall(function()
                 if (_G.FastAttackStrix_Mode == "Super Fast Attack") then
-                    _G.Fast_Delay = 1e-9;
+                    _G.Fast_Delay = 0000000000000,1e-9;
                 end
             end);
         end
